@@ -20,7 +20,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Mounesh S","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"CasaRetail AI"},"address":{"@type":"PostalAddress","addressLocality":"Salem","addressRegion":"Tamil Nadu","addressCountry":"IN"},"url":"https://mounesh-s.github.io/","sameAs":["https://github.com/Mounesh-S","https://www.linkedin.com/in/mounesh-s-131a56273","https://leetcode.com/u/Mounesh2904"]}
+  {"@context":"https://schema.org","@type":"Person","name":"Mounesh S","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"CasaRetail AI"},"address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"},"url":"https://mounesh-s.github.io/","sameAs":["https://github.com/Mounesh-S","https://www.linkedin.com/in/mounesh-s-131a56273","https://leetcode.com/u/Mounesh2904"]}
   </script>
 </head>
 <body>
@@ -55,7 +55,7 @@
     <!-- ─────────────── HERO ─────────────── -->
     <section class="hero" id="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
-        <p class="eyebrow load" style="--d:0"><span class="live-dot"></span>Software Engineer at CasaRetail AI · Salem, India</p>
+        <p class="eyebrow load" style="--d:0"><span class="live-dot"></span>Software Engineer at CasaRetail AI · Chennai, India</p>
         <h1 id="hero-title" class="hero-title load" style="--d:1">
           <span class="hero-hello">Hi, I'm</span>
           <span class="gradient-text">Mounesh S</span>
@@ -84,8 +84,8 @@
     <section class="impact" id="impact" aria-label="Impact in numbers">
       <div class="container stats">
         <div class="stat glass reveal" style="--d:0">
-          <p class="stat-num"><span class="count" data-to="0">0</span><small> / 80,989</small></p>
-          <p class="stat-label">requests dropped across 5 live configuration publishes under load</p>
+          <p class="stat-num"><span class="count" data-to="4">0</span></p>
+          <p class="stat-label">ad platforms in one live AI publisher (Instagram, Facebook, Google Ads, YouTube)</p>
         </div>
         <div class="stat glass reveal" style="--d:1">
           <p class="stat-num"><span class="count" data-to="49">0</span><small>%</small></p>
@@ -93,11 +93,11 @@
         </div>
         <div class="stat glass reveal" style="--d:2">
           <p class="stat-num"><span class="count" data-to="200904">0</span></p>
-          <p class="stat-label">bills in one historical import, plus 685,000+ product records</p>
+          <p class="stat-label">bills brought onto the platform in one historical import</p>
         </div>
         <div class="stat glass reveal" style="--d:3">
-          <p class="stat-num"><span class="count" data-to="40">0</span><small>+</small></p>
-          <p class="stat-label">retail tenants on the software I work on</p>
+          <p class="stat-num"><span class="count" data-to="5">0</span></p>
+          <p class="stat-label">billing modules built as sole developer</p>
         </div>
       </div>
     </section>
@@ -111,18 +111,18 @@
         </header>
         <div class="about-grid">
           <div class="about-text glass reveal">
-            <p>I'm a Software Engineer at <strong>CasaRetail AI</strong>, a startup building AI retail analytics, loyalty and billing software for 40+ retail tenants. I joined as an intern in July 2025 and moved to a full-time role in June 2026.</p>
+            <p>I'm a Software Engineer at <strong>CasaRetail AI</strong>, a startup building AI retail analytics, loyalty and billing software for retail businesses. I joined as an intern in July 2025, worked full-time on the core product from December 2025, and moved to a full-time role in June 2026.</p>
             <p>My work sits where products meet data: integration platforms where a new vendor is a configuration change instead of a deployment, ETL pipelines that land hundreds of thousands of records cleanly, and LLM features built as <strong>DSPy programs</strong> that can be tuned and measured, not hand-tuned prompt strings.</p>
             <p>I hold a B.Tech in Artificial Intelligence and Data Science from Bannari Amman Institute of Technology (CGPA 8.24/10) and I'm a Reliance Undergraduate Scholar.</p>
           </div>
           <div class="focus-list">
             <article class="focus glass reveal tilt" style="--d:0">
               <span class="focus-icon"><svg viewBox="0 0 24 24"><use href="#i-server" /></svg></span>
-              <div><h3>Backend platforms</h3><p>Multi-tenant APIs and integration runtimes with idempotency, retries and zero-downtime restarts.</p></div>
+              <div><h3>Backend platforms</h3><p>REST APIs and a configuration-driven integration platform with hot reloads and zero-downtime restarts.</p></div>
             </article>
             <article class="focus glass reveal tilt" style="--d:1">
               <span class="focus-icon"><svg viewBox="0 0 24 24"><use href="#i-flow" /></svg></span>
-              <div><h3>Data pipelines</h3><p>Configuration-driven ETL and Kafka streaming into PostgreSQL and ClickHouse, with dead-letter handling.</p></div>
+              <div><h3>Data pipelines</h3><p>Apache NiFi flows, Python ETL and Kafka streaming into PostgreSQL and ClickHouse, with dead-letter handling.</p></div>
             </article>
             <article class="focus glass reveal tilt" style="--d:2">
               <span class="focus-icon"><svg viewBox="0 0 24 24"><use href="#i-spark" /></svg></span>
@@ -149,13 +149,14 @@
                 <span class="tl-date">June 2026 – Present</span>
               </div>
               <ul class="tl-points">
-                <li>Engineered a 3-tier vendor integration platform (React console, Node.js and PostgreSQL control plane, stateless integration runtime) where new vendors ship as configuration, with no per-vendor code or deployment.</li>
-                <li>Separated a control plane that publishes immutable configuration versions from a data plane that compiles them in memory; 5 live publishes under load dropped <strong>0 of 80,989</strong> requests.</li>
-                <li>Reduced 99th-percentile routing latency <strong>49%</strong> (3.62 ms → 1.85 ms in load tests) with 2 stateless Nginx-fronted replicas, and made restarts zero-downtime.</li>
-                <li>Built fault-tolerant ingestion: requests persisted to disk before acknowledgment, content-derived idempotency keys, capped exponential-backoff retries.</li>
-                <li>Developed a React tenant-onboarding console for database, API and secure-file-transfer feeds with AI-assisted column mapping using DSPy.</li>
+                <li>Turned vendor onboarding from <strong>days of coding into hours of configuration</strong> by single-handedly designing an integration platform on customized, self-hosted Kaoto; routes live in PostgreSQL and hot-reload without restarts.</li>
+                <li>Scaled the runtime to 2 containers behind an Nginx load balancer, cutting 99th-percentile latency <strong>49%</strong> (3.62 ms → 1.85 ms in load tests) with zero-downtime restarts.</li>
+                <li>Standardized tenant data ingestion as sole owner of self-hosted Apache NiFi, with reusable, version-controlled flows and Discord failure alerts, plus a React console that turns setup forms for database, API and SFTP feeds into NiFi configuration.</li>
+                <li>Migrated <strong>millions of rows</strong> from PostgreSQL to ClickHouse as sole owner, with batched parallel loads, row-count checks and failure alerts.</li>
+                <li>Cut server cost and sped up log search by moving API audit logs from Elasticsearch to ClickHouse.</li>
+                <li>Moved heavy Docker builds off production servers to GitHub Actions, deploying through self-hosted GoCD CI/CD.</li>
               </ul>
-              <ul class="chips" aria-label="Technologies"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Nginx</li><li>Docker</li><li>Prometheus</li><li>DSPy</li></ul>
+              <ul class="chips" aria-label="Technologies"><li>Kaoto</li><li>Apache NiFi</li><li>React</li><li>PostgreSQL</li><li>ClickHouse</li><li>Nginx</li><li>Docker</li><li>GoCD</li></ul>
             </div>
           </li>
           <li class="tl-item reveal">
@@ -166,10 +167,10 @@
                 <span class="tl-date">July 2025 – May 2026</span>
               </div>
               <ul class="tl-points">
-                <li>Wrote configuration-driven Python ETL pipelines for a <strong>200,904-bill</strong> historical import (plus 685,000+ product records) into PostgreSQL and ClickHouse.</li>
-                <li>Extended a Kafka-to-ClickHouse streaming service with offset management, retries, dead-letter handling and alerting on failed records.</li>
-                <li>Built FastAPI and Express.js REST APIs with role-based access control, and migrated audit logs from Elasticsearch to ClickHouse.</li>
-                <li>Migrated loyalty data between PostgreSQL and ClickHouse across 40+ tenant datasets, fixing duplicate and expiry mismatches.</li>
+                <li>Worked full-time on the core product from December 2025.</li>
+                <li>Built FastAPI and Express.js REST APIs with role-based access control, and sped up slow reports through query indexing.</li>
+                <li>Brought a retailer's full sales history onto the platform, importing <strong>200,904 bills</strong> through configuration-driven Python ETL and reconciling loyalty data.</li>
+                <li>Made Kafka-to-ClickHouse streaming reliable, so failed records are retried, parked in a dead-letter queue and flagged by alerts instead of silently lost.</li>
                 <li>Resolved 4 classes of production incidents: driver compatibility, ClickHouse parsing, Kafka offsets and Redis timeouts.</li>
               </ul>
               <ul class="chips" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Express</li><li>Kafka</li><li>ClickHouse</li><li>Elasticsearch</li><li>Redis</li></ul>
@@ -214,28 +215,28 @@
           <article class="project glass tilt reveal" data-cat="platform" style="--hue:190">
             <div class="project-top"><span class="tag">Platform · CasaRetail AI</span><span class="badge">Internal</span></div>
             <h3>Vendor Integration Platform</h3>
-            <p>New vendors ship as configuration: no per-vendor code, no deployment.</p>
-            <p class="metric"><strong>0 / 80,989</strong> requests dropped during 5 live publishes</p>
-            <ul class="chips"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Nginx</li><li>Docker</li></ul>
+            <p>New vendors ship as configuration: no per-vendor code, no restarts.</p>
+            <p class="metric"><strong>Days → hours</strong> to onboard a vendor</p>
+            <ul class="chips"><li>Kaoto</li><li>PostgreSQL</li><li>Nginx</li><li>Docker</li></ul>
             <button class="project-open" aria-label="Read the Vendor Integration Platform case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
             <template class="case">
               <p class="tag">Platform · CasaRetail AI · Internal</p>
               <h3>Vendor Integration Platform</h3>
               <h4>The problem</h4>
-              <p>Every new vendor integration meant new code and a new deployment.</p>
+              <p>Every new vendor integration meant days of new code, and the same kind of work kept coming back.</p>
               <h4>What I built</h4>
               <ul>
-                <li>A 3-tier platform: a React console, a Node.js and PostgreSQL control plane that publishes immutable configuration versions, and a stateless integration runtime that compiles them in memory.</li>
-                <li>Fault-tolerant ingestion: requests persisted to disk before acknowledgment, duplicates removed with content-derived idempotency keys, and capped exponential-backoff retries.</li>
-                <li>A secured ingress with 3 controls (API-key identity, tenant-scoped routing, payload size limits), shipped as 1 Docker image configured through environment variables, with Prometheus metrics.</li>
+                <li>Designed alone: an integration platform on a customized, self-hosted Kaoto, where each vendor's route is stored as configuration in PostgreSQL.</li>
+                <li>A polling middleware that picks up route changes and hot-reloads them in memory, so onboarding needs no new code and no restarts.</li>
+                <li>The runtime scaled to 2 containers behind an Nginx load balancer, so updates roll out with zero downtime.</li>
               </ul>
               <h4>The result</h4>
               <div class="case-metrics">
-                <div><strong>0 / 80,989</strong><span>requests dropped across 5 live publishes</span></div>
+                <div><strong>Days → hours</strong><span>to onboard a new vendor</span></div>
                 <div><strong>−49%</strong><span>p99 latency, 3.62 → 1.85 ms</span></div>
-                <div><strong>0 s</strong><span>restart downtime (was a 3 s window)</span></div>
+                <div><strong>0</strong><span>downtime on restarts</span></div>
               </div>
-              <ul class="chips"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Nginx</li><li>Docker</li><li>Prometheus</li></ul>
+              <ul class="chips"><li>Kaoto</li><li>PostgreSQL</li><li>Nginx</li><li>Docker</li></ul>
             </template>
           </article>
 
@@ -276,52 +277,78 @@
           <article class="project glass tilt reveal" data-cat="ai" style="--hue:265">
             <div class="project-top"><span class="tag">AI agents · Personal</span><span class="badge">Private</span></div>
             <h3>Maestro</h3>
-            <p>A CLI that routes coding tasks across Claude, Codex and Gemini agents and chains their work.</p>
+            <p>A CLI where Claude, Codex and Gemini agents write, review and fix code like a small team.</p>
             <p class="metric"><strong>0 LLM calls</strong> to route a clear task (was 20–28K tokens)</p>
             <ul class="chips"><li>Python</li><li>tmux</li><li>Claude Code</li><li>Codex CLI</li></ul>
             <button class="project-open" aria-label="Read the Maestro case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
             <template class="case">
               <p class="tag">AI agents · Personal project · Source not public yet</p>
-              <h3>Maestro: Multi-Provider AI Agent Orchestrator</h3>
+              <h3>Maestro: Multi-Agent AI Coding Orchestrator</h3>
               <h4>The problem</h4>
               <p>Asking an LLM to decide which agent should handle a task cost 20,000 to 28,000 tokens per routing call (measured), even when the right choice was obvious.</p>
               <h4>What I built</h4>
               <ul>
                 <li>Heuristic routing, so clear tasks need 0 LLM calls to route.</li>
                 <li>3 chained stages (implement → review → fix) through file-based hand-offs, on a fork of AWS CLI Agent Orchestrator.</li>
-                <li>4 agent profiles sharing a coding-standards prompt, headless Claude Code and Codex runs, and per-account credential isolation.</li>
+                <li>4 agent profiles sharing a coding-standards prompt, with headless Claude Code and Codex runs.</li>
+                <li>No API keys needed: it runs on the subscription accounts developers already have, and also works with local models.</li>
               </ul>
               <h4>The result</h4>
               <div class="case-metrics">
                 <div><strong>0</strong><span>routing calls for clear tasks</span></div>
                 <div><strong>3</strong><span>chained agent stages</span></div>
-                <div><strong>5</strong><span>validation runs</span></div>
+                <div><strong>0</strong><span>API keys required</span></div>
               </div>
               <ul class="chips"><li>Python</li><li>Git</li><li>tmux</li><li>Claude Code</li><li>Codex CLI</li><li>Gemini CLI</li></ul>
             </template>
           </article>
 
-          <!-- 4 -->
-          <article class="project glass tilt reveal" data-cat="ai fullstack" style="--hue:160">
-            <div class="project-top"><span class="tag">AI · Full-stack · CasaRetail AI</span><span class="badge">Internal</span></div>
-            <h3>Tenant Onboarding Console</h3>
-            <p>From a tenant's first connection to their first trusted data sync.</p>
-            <p class="metric"><strong>3 feed types</strong> · AI-assisted column mapping</p>
-            <ul class="chips"><li>React</li><li>Python</li><li>DSPy</li><li>SQL</li></ul>
-            <button class="project-open" aria-label="Read the Tenant Onboarding Console case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
+          <!-- 3b -->
+          <article class="project glass tilt reveal" data-cat="ai fullstack" style="--hue:120">
+            <div class="project-top"><span class="tag">AI · Full-stack · CasaRetail AI</span><span class="badge badge-live">Live</span></div>
+            <h3>AI Social Media and Ads Manager</h3>
+            <p>One dashboard for retailers to create, publish and measure social posts and ads, with AI doing the creative work.</p>
+            <p class="metric"><strong>4 platforms</strong> · Instagram, Facebook, Google Ads, YouTube</p>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>LLM APIs</li><li>ClickHouse</li></ul>
+            <button class="project-open" aria-label="Read the AI Social Media and Ads Manager case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
             <template class="case">
-              <p class="tag">AI · Full-stack · CasaRetail AI · Internal</p>
-              <h3>Tenant Onboarding Console</h3>
+              <p class="tag">AI · Full-stack · CasaRetail AI · Live</p>
+              <h3>AI Social Media and Ads Manager</h3>
               <h4>The problem</h4>
-              <p>Before any analytics or loyalty feature can work, a new tenant needs a reliable connection, correct column mappings and their historical data loaded, and that setup was slow and manual.</p>
+              <p>Retailers had to post and run ads on every platform separately, write their own captions and images, and guess which posts actually worked.</p>
               <h4>What I built</h4>
               <ul>
-                <li>A React console for 3 feed types (database, API, secure file transfer) with connection testing and historical data loading.</li>
-                <li>Column mapping with AI-assisted suggestions from DSPy that propose source-to-target schema mappings.</li>
+                <li>Owned end to end a live publisher for Instagram, Facebook, Google Ads and YouTube, on a pluggable connector design so new platforms plug in without rewriting core logic.</li>
+                <li>AI image and caption generation with content suggestions.</li>
+                <li>Reach analytics that show which posts and ads perform best and which areas to target.</li>
               </ul>
               <h4>The result</h4>
-              <p>Tenants need less manual configuration to go from first connection to first sync.</p>
-              <ul class="chips"><li>React</li><li>Python</li><li>DSPy</li><li>SQL</li></ul>
+              <p>Retailers create, publish and measure posts and ads across platforms from one place.</p>
+              <ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>ClickHouse</li><li>LLM APIs</li><li>Meta Graph API</li><li>Google Ads API</li></ul>
+            </template>
+          </article>
+
+          <!-- 4 -->
+          <article class="project glass tilt reveal" data-cat="fullstack data" style="--hue:160">
+            <div class="project-top"><span class="tag">Full-stack · Data · CasaRetail AI</span><span class="badge">Internal</span></div>
+            <h3>Tenant Onboarding Console</h3>
+            <p>Setup forms that become Apache NiFi data flows, without hand-editing flows.</p>
+            <p class="metric"><strong>3 feed types</strong> · database, API, SFTP</p>
+            <ul class="chips"><li>React</li><li>Apache NiFi</li></ul>
+            <button class="project-open" aria-label="Read the Tenant Onboarding Console case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
+            <template class="case">
+              <p class="tag">Full-stack · Data · CasaRetail AI · Internal</p>
+              <h3>Tenant Onboarding Console</h3>
+              <h4>The problem</h4>
+              <p>Before any analytics or loyalty feature can work, each new tenant's data feed has to be set up as a data flow, and building every flow by hand was slow and easy to get wrong.</p>
+              <h4>What I built</h4>
+              <ul>
+                <li>A React console that turns setup forms for 3 feed types (database, API, SFTP) into Apache NiFi flow configuration.</li>
+                <li>Built on the self-hosted NiFi I own, with reusable, version-controlled flows and Discord failure alerts.</li>
+              </ul>
+              <h4>The result</h4>
+              <p>New tenant feeds are set up through a form instead of hand-built data flows.</p>
+              <ul class="chips"><li>React</li><li>Apache NiFi</li></ul>
             </template>
           </article>
 
@@ -354,9 +381,9 @@
           <article class="project glass tilt reveal" data-cat="data" style="--hue:210">
             <div class="project-top"><span class="tag">Data · CasaRetail AI</span><span class="badge">Internal</span></div>
             <h3>Retail Data Pipelines</h3>
-            <p>Configuration-driven ETL and Kafka streaming into PostgreSQL and ClickHouse.</p>
-            <p class="metric"><strong>200,904 bills</strong> + 685,000+ products in one import</p>
-            <ul class="chips"><li>Python</li><li>Kafka</li><li>ClickHouse</li><li>Polars</li></ul>
+            <p>Python ETL, Kafka streaming and a large migration into PostgreSQL and ClickHouse.</p>
+            <p class="metric"><strong>200,904 bills</strong> in one historical import</p>
+            <ul class="chips"><li>Python</li><li>Kafka</li><li>ClickHouse</li><li>PostgreSQL</li></ul>
             <button class="project-open" aria-label="Read the Retail Data Pipelines case study"><span>Case study</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow" /></svg></button>
             <template class="case">
               <p class="tag">Data engineering · CasaRetail AI · Internal</p>
@@ -365,18 +392,17 @@
               <p>Retail feeds arrive in different shapes from many tenants, and failed records need a path back into the system instead of disappearing.</p>
               <h4>What I built</h4>
               <ul>
-                <li>Configuration-driven Python ETL using the strategy pattern for per-type mappings and batched loads into PostgreSQL and ClickHouse.</li>
-                <li>Kafka-to-ClickHouse streaming with offset management, batched runs, retries, dead-letter handling and alerting on failed records.</li>
-                <li>Ingestion from secure file transfer, CSV and Excel sources with Pandas and Polars, plus Apache NiFi flows for scheduled extraction.</li>
-                <li>Loyalty-data migration across 40+ tenant datasets, and audit logs moved from Elasticsearch to ClickHouse.</li>
+                <li>Configuration-driven Python ETL that brought a retailer's full sales history onto the platform and reconciled their loyalty data.</li>
+                <li>Kafka-to-ClickHouse streaming where failed records are retried, parked in a dead-letter queue and flagged by alerts instead of silently lost.</li>
+                <li>A PostgreSQL-to-ClickHouse migration of millions of rows with batched parallel loads, row-count checks and failure alerts.</li>
+                <li>API audit logs moved from Elasticsearch to ClickHouse to cut server cost and speed up search.</li>
               </ul>
               <h4>The result</h4>
               <div class="case-metrics">
                 <div><strong>200,904</strong><span>bills in one import</span></div>
-                <div><strong>685,000+</strong><span>product records</span></div>
-                <div><strong>40+</strong><span>tenant datasets reconciled</span></div>
+                <div><strong>Millions</strong><span>of rows migrated safely</span></div>
               </div>
-              <ul class="chips"><li>Python</li><li>Pandas</li><li>Polars</li><li>Kafka</li><li>ClickHouse</li><li>PostgreSQL</li><li>Apache NiFi</li></ul>
+              <ul class="chips"><li>Python</li><li>Kafka</li><li>ClickHouse</li><li>PostgreSQL</li><li>Elasticsearch</li></ul>
             </template>
           </article>
 
@@ -417,7 +443,7 @@
               <p>Unusual typed input on an endpoint can be a security signal. Can a model learn what normal looks like and flag the rest?</p>
               <h4>What we built</h4>
               <ul>
-                <li>A multithreaded Python keystroke logger with a Tkinter GUI and Fernet-encrypted logs.</li>
+                <li>A multithreaded Python input logger for security research, with a Tkinter start/stop screen and Fernet-encrypted logs.</li>
                 <li>A One-Class SVM trained on word length that flags anomalous words.</li>
               </ul>
               <h4>The result</h4>
@@ -441,16 +467,16 @@
         </header>
         <div class="skills-grid">
           <div class="skill-group glass reveal tilt" style="--d:0"><h3><span>01</span>Languages</h3><ul class="chips"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li></ul></div>
-          <div class="skill-group glass reveal tilt" style="--d:1"><h3><span>02</span>Backend</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>OAuth 2.0</li><li>JWT</li><li>RBAC</li></ul></div>
+          <div class="skill-group glass reveal tilt" style="--d:1"><h3><span>02</span>Backend</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>GraphQL</li><li>WebSocket</li><li>OAuth 2.0</li><li>JWT</li><li>RBAC</li></ul></div>
           <div class="skill-group glass reveal tilt" style="--d:2"><h3><span>03</span>Frontend</h3><ul class="chips"><li>React</li><li>Material UI</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li></ul></div>
-          <div class="skill-group glass reveal tilt" style="--d:3"><h3><span>04</span>Data &amp; databases</h3><ul class="chips"><li>PostgreSQL</li><li>ClickHouse</li><li>MySQL</li><li>SQL Server</li><li>Redis</li><li>Elasticsearch</li><li>Kafka</li><li>Pandas</li><li>Polars</li></ul></div>
-          <div class="skill-group glass reveal tilt" style="--d:4"><h3><span>05</span>AI &amp; LLMs</h3><ul class="chips"><li>DSPy</li><li>LiteLLM</li><li>LLM-as-judge evaluation</li><li>AI agents</li><li>Claude Code</li><li>Codex CLI</li><li>scikit-learn</li></ul></div>
-          <div class="skill-group glass reveal tilt" style="--d:5"><h3><span>06</span>DevOps &amp; tools</h3><ul class="chips"><li>Docker</li><li>Linux</li><li>Nginx</li><li>GitHub Actions</li><li>Prometheus</li><li>pytest</li><li>Git</li></ul></div>
+          <div class="skill-group glass reveal tilt" style="--d:3"><h3><span>04</span>Data &amp; databases</h3><ul class="chips"><li>PostgreSQL</li><li>PgBouncer</li><li>ClickHouse</li><li>MySQL</li><li>Redis</li><li>Elasticsearch</li><li>Kafka</li><li>Apache NiFi</li><li>Kaoto</li></ul></div>
+          <div class="skill-group glass reveal tilt" style="--d:4"><h3><span>05</span>AI &amp; LLMs</h3><ul class="chips"><li>DSPy</li><li>LiteLLM</li><li>MCP</li><li>LLM-as-judge evaluation</li><li>AI agents</li><li>Claude Code</li><li>Codex CLI</li><li>scikit-learn</li></ul></div>
+          <div class="skill-group glass reveal tilt" style="--d:5"><h3><span>06</span>DevOps &amp; tools</h3><ul class="chips"><li>Docker</li><li>Linux</li><li>Nginx</li><li>GitHub Actions</li><li>GoCD</li><li>AWS</li><li>Jest</li><li>Postman</li><li>Git</li></ul></div>
         </div>
         <div class="marquee reveal" aria-hidden="true">
           <div class="marquee-track">
-            <span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Kafka</span><span>ClickHouse</span><span>PostgreSQL</span><span>Redis</span><span>DSPy</span><span>Docker</span><span>Nginx</span><span>Prometheus</span><span>Polars</span>
-            <span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Kafka</span><span>ClickHouse</span><span>PostgreSQL</span><span>Redis</span><span>DSPy</span><span>Docker</span><span>Nginx</span><span>Prometheus</span><span>Polars</span>
+            <span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Kafka</span><span>ClickHouse</span><span>PostgreSQL</span><span>Redis</span><span>DSPy</span><span>Docker</span><span>Nginx</span><span>Apache NiFi</span><span>Kaoto</span>
+            <span>Python</span><span>TypeScript</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Kafka</span><span>ClickHouse</span><span>PostgreSQL</span><span>Redis</span><span>DSPy</span><span>Docker</span><span>Nginx</span><span>Apache NiFi</span><span>Kaoto</span>
           </div>
         </div>
       </div>
@@ -495,7 +521,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Mounesh S · Salem, India</p>
+      <p>© <span id="year">2026</span> Mounesh S · Chennai, India</p>
       <p>Hand-built with HTML, CSS and Three.js · <a href="#hero">Back to top ↑</a></p>
     </div>
   </footer>
